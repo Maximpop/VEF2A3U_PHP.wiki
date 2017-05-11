@@ -1,0 +1,2 @@
+Welcome to the VEF2A3U_PHP wiki!
+Verkefni er unnið eftir liði B í lokaverkafna skýrslu. það er mjög gott og örrugt password hashing og salting kerfi. eftir að notandi loggar sig inn getur hann uploadað myndir og birtast þær á admin.php sem thumbnail ef ýtt er á mynd opnast original myndin semsagt full size. thumbnails eru gerð með því að reikna út aspect ratio og minnka þær eftir því. það fylgir stærð í Kb með hverri mynd.
